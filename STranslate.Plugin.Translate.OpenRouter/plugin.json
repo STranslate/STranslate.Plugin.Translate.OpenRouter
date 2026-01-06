@@ -1,0 +1,10 @@
+{
+  "PluginID": "6d720a1bc4a5e6f396c3e086442cbcd9",
+  "Name": "OpenRouter",
+  "Description": "OpenRouter plugin for STranslate",
+  "Author": "zggsong",
+  "Version": "1.0.0",
+  "Website": "https://github.com/STranslate/STranslate.Plugin.Translate.OpenRouter",
+  "ExecuteFileName": "STranslate.Plugin.Translate.OpenRouter.dll",
+  "IconPath": "icon.png"
+}
