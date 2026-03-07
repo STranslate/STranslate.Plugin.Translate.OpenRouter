@@ -3,7 +3,7 @@
   "Name": "OpenRouter",
   "Description": "OpenRouter plugin for STranslate",
   "Author": "zggsong",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Website": "https://github.com/STranslate/STranslate.Plugin.Translate.OpenRouter",
   "ExecuteFileName": "STranslate.Plugin.Translate.OpenRouter.dll",
   "IconPath": "icon.png"
