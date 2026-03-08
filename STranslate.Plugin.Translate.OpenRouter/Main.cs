@@ -179,7 +179,7 @@ public class Main : LlmTranslatePluginBase
             var parsedData = JsonNode.Parse(preprocessString);
 
             // 提取content的值
-            var contentValue = parsedData?["choices"]?[0]?["delta"]?["content"]?.ToString();
+            var contentValue = parsedData?["choices"]?.AsArray().FirstOrDefault()?["delta"]?["content"]?.ToString();
 
             if (string.IsNullOrEmpty(contentValue))
                 return;
